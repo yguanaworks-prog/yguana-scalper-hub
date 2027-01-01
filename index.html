@@ -212,6 +212,10 @@
               <a id="ctaWa" href="https://wa.me/6285177871264?text=Halo%20YGUANA%20WORKS%20%26%20Iggy!%20Saya%20mau%20tanya%20lisensi%20%2F%20trial%20YGUANA%20SCALPER%20v4.23" target="_blank" rel="noopener noreferrer" class="comic-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-yellow-300 px-3 text-center text-xs sm:text-sm font-black leading-none text-slate-950 whitespace-nowrap">💬 Ngobrol di WhatsApp</a>
               <button id="ctaSetup" type="button" class="comic-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-sky-200 px-3 text-center text-xs sm:text-sm font-black leading-none text-slate-950 whitespace-nowrap">🔧 Setup MT5 Bareng Iggy</button>
             </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-stretch">
+              <a id="ctaDownloadEa" href="https://drive.google.com/drive/folders/15VwwaaXpzEqZxgKpBy5GgrmRvXXK2miE?usp=drive_link" target="_blank" rel="noopener noreferrer" class="comic-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-violet-200 px-3 text-center text-xs sm:text-sm font-black leading-none text-slate-950 whitespace-nowrap">📥 Unduh EA YGUANA SCALPER</a>
+              <a id="ctaUserManual" href="https://drive.google.com/drive/folders/13vP_oBpXIqvwgUW4XzHX5jcWNwuj8-l0?usp=drive_link" target="_blank" rel="noopener noreferrer" class="comic-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-rose-200 px-3 text-center text-xs sm:text-sm font-black leading-none text-slate-950 whitespace-nowrap">📘 User Manual (ID / EN)</a>
+            </div>
           </div>
 
           <!-- Iggy Hero Polaroid + Speech Bubble -->
@@ -406,7 +410,11 @@
                 <div id="chkBar" class="h-full rounded-full bg-gradient-to-r from-emerald-400 to-teal-400 transition-all duration-300" style="width:0%"></div>
               </div>
             </div>
-            <button id="btnResetChk" type="button" class="comic-btn mt-2 rounded-xl bg-rose-200 px-3.5 py-1.5 text-xs font-black text-slate-900">🔄 Reset Ceklis</button>
+            <div class="flex flex-wrap items-center gap-2 pt-2">
+              <button id="btnResetChk" type="button" class="comic-btn rounded-xl bg-rose-200 px-3.5 py-1.5 text-xs font-black text-slate-900">🔄 Reset Ceklis</button>
+              <a id="setupDownloadEa" href="https://drive.google.com/drive/folders/15VwwaaXpzEqZxgKpBy5GgrmRvXXK2miE?usp=drive_link" target="_blank" rel="noopener noreferrer" class="comic-btn rounded-xl bg-violet-200 px-3.5 py-1.5 text-xs font-black text-slate-900">📥 Unduh EA YGUANA SCALPER</a>
+              <a id="setupUserManual" href="https://drive.google.com/drive/folders/13vP_oBpXIqvwgUW4XzHX5jcWNwuj8-l0?usp=drive_link" target="_blank" rel="noopener noreferrer" class="comic-btn rounded-xl bg-amber-200 px-3.5 py-1.5 text-xs font-black text-slate-900">📘 User Manual (ID / EN)</a>
+            </div>
           </div>
           <div class="md:col-span-4 flex justify-center">
             <button id="installIggyBtn" type="button" class="rounded-[1.5rem] border-[3px] border-slate-900 bg-[#fdf9ee] p-1.5 shadow-[5px_5px_0_#1e293b] hover:rotate-2 transition">
@@ -634,6 +642,8 @@
         heroBadge: "Rilis Resmi v4.23 • MetaTrader 5 Desktop",
         heroDesc: "Si iguana berkacamata siap nemenin kamu scalping XAUUSD & Forex pakai 8 garis interaktif, rem darurat BRAKE, auto-buffer sesi, proteksi berita otomatis, dan tampilan super ramah pemula!",
         ctaPricing: "💸 Lihat Harga Lisensi", ctaWa: "💬 Ngobrol di WhatsApp", ctaSetup: "🔧 Setup MT5 Bareng Iggy",
+        ctaDownloadEa: "📥 Unduh EA YGUANA SCALPER", ctaUserManual: "📘 User Manual (ID / EN)",
+        setupDownloadEa: "📥 Unduh EA YGUANA SCALPER", setupUserManual: "📘 User Manual (ID / EN)",
         tapHint: "👆 Klik Iggy!",
         duo1Tag: "1× Klik & Tombol [L]", duo1Title: "Gembok Chart Anti-Ribet!",
         duo1Desc: "Bawaan awal layar TERBUKA bebas geser. Mau dikunci biar nggak kesenggol mouse? 1× klik ikon gembok atau pencet [L] beres!",
@@ -672,6 +682,8 @@
         heroBadge: "Official Release v4.23 • MetaTrader 5 Desktop",
         heroDesc: "Your cool-shades iguana buddy is here to help you scalp XAUUSD & Forex with 8 interactive lines, BRAKE protection, session auto-buffer, news guard, and beginner-friendly vibes!",
         ctaPricing: "💸 See License Plans", ctaWa: "💬 Chat on WhatsApp", ctaSetup: "🔧 MT5 Setup w/ Iggy",
+        ctaDownloadEa: "📥 Download EA YGUANA SCALPER", ctaUserManual: "📘 User Manual (ID / EN)",
+        setupDownloadEa: "📥 Download EA YGUANA SCALPER", setupUserManual: "📘 User Manual (ID / EN)",
         tapHint: "👆 Boop Iggy!",
         duo1Tag: "1× Click & [L] Key", duo1Title: "No-Stress Chart Padlock!",
         duo1Desc: "Starts UNLOCKED so you can pan freely. Need to lock it from accidental bumps? 1× click the padlock or hit [L]!",
@@ -958,7 +970,7 @@
       const t = I18N[state.lang];
       const map = [
         "hdrTag", "navHome", "navSetup", "navCalc", "navAff", "heroBadge", "heroDesc",
-        "ctaPricing", "ctaWa", "ctaSetup", "tapHint",
+        "ctaPricing", "ctaWa", "ctaSetup", "ctaDownloadEa", "ctaUserManual", "setupDownloadEa", "setupUserManual", "tapHint",
         "duo1Tag", "duo1Title", "duo1Desc", "duo2Tag", "duo2Title", "duo2Desc",
         "featHeading", "featSub", "f1t", "f1d", "f2t", "f2d", "f3t", "f3d",
         "f4t", "f4d", "f5t", "f5d", "f6t", "f6d", "priceHeading",
